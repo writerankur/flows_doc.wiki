@@ -1,2 +1,2 @@
 * home
-** flows_dashboard
+* * flows_dashboard
